@@ -597,94 +597,27 @@ body.continuous-layout #nav-tab-id {
 }
 
 
-/*heading text fade in and out continously*/
-/*#fadingTextContainer {
-  position: relative;
-  width: max-content;
-}*/
-/*
+/* Reserve room for the longest role while allowing it to wrap at narrow widths. */
+#fadingTextContainer {
+    display: grid;
+    width: 100%;
+    margin: 0.5rem 0;
+    line-height: 1.6;
+}
 .fading-text {
-  position: absolute;
-  opacity: 0;
-  transition: opacity 1s ease-in-out;
-  white-space: nowrap; 
-}*/
-/*
-.fading-text.show {
-  opacity: 1;
-}*/
-
-/* Default container style */
-
-/*heading text fade in and out continously*/
-/* Original styles for screens larger than 991px */
-@media (min-width: 992px) {
-  #fadingTextContainer {
-    position: relative;
-    width: max-content;
-    /*margin: 0; *//* Reset any margin applied for centering on smaller screens */
-    /* margin-bottom: 122rem; */
-    /* margin-top: 122rem; */
-   
-    
-  }
-  #sampid{
-    /* margin-bottom: 1rem; */
-    margin-top: 1.5rem;
-  }
-
-  .fading-text {
-    position: absolute;
+    grid-area: 1 / 1;
+    min-width: 0;
     opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
     transition: opacity 1s ease-in-out;
-    white-space: nowrap; /* Prevents line breaks */
-  }
-
-  .fading-text.show {
-    opacity: 1;
-  }
 }
-
-/* Styles for screens 991px and smaller */
-@media (max-width: 991px) {
-  #fadingTextContainer {
-    position: relative;
-    width: 100%; /* Ensure the container takes up the full width */
-    text-align: center; /* Center the text horizontally within the container */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 2rem;
-    overflow: hidden;
-    margin-bottom: 0.4rem;
-    margin-top: 0.45rem;
-  }
-  #sampid{
-    margin-bottom: 0.45rem;
-    margin-top: 0.2rem;
-  }
-
-  .fading-text {
-    position: absolute; /* Stack the texts on top of each other */
-    top: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    opacity: 0 !important;
-    transition: opacity 1s ease-in-out;
-    white-space: nowrap; /* Prevents line breaks */
-    max-width: 100%;
-  }
-
-  .fading-text.show {
-    opacity: 1 !important;
-  }
-}
-
-
-
-
-
-
+.fading-text.show { opacity: 1; visibility: visible; pointer-events: auto; }
+#sampid { display: block; margin: 0.3rem 0; overflow-wrap: anywhere; }
+.contact-message { display: block; min-height: 3.2em; line-height: 1.5; }
+.profile-socials { flex-wrap: wrap; gap: 6px; }
 
 /*Enlarge image on hover (edu images) */
 .cen {
@@ -752,19 +685,19 @@ body.continuous-layout #nav-tab-id {
 /* Mobile Responsiveness Improvements */
 @media (max-width: 576px) {
     h1 {
-        font-size: 1.75rem !important;
+        font-size: 1.75rem;
     }
     h2 {
-        font-size: 1.5rem !important;
+        font-size: 1.5rem;
     }
     h3 {
-        font-size: 1.3rem !important;
+        font-size: 1.3rem;
     }
     
     /* Better container usage on small screens */
     .container {
-        padding-left: 10px;
-        padding-right: 10px;
+        padding-left: 15px;
+        padding-right: 15px;
     }
 
     /* Scrollable tabs for mobile */
@@ -801,3 +734,44 @@ body.continuous-layout #nav-tab-id {
         display: block;
     }
 }
+
+/* Accessible fixed control, including phone safe areas. */
+#back-to-top {
+    position: fixed;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+    z-index: 1100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #007bff;
+    color: #fff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+#back-to-top[hidden] { display: none; }
+#back-to-top:hover { background: #0056b3; }
+#back-to-top:focus-visible { outline: 3px solid #121331; outline-offset: 3px; }
+
+@media (max-width: 768px) {
+    body.continuous-layout .tab-content { min-width: 0; }
+    #sampid .copy-email { font-size: 0.85rem; }
+    body.continuous-layout .tab-pane { overflow-wrap: anywhere; }
+    .tab-content .text-justify { text-align: left !important; }
+    #add-step-animation { display: block; padding: 0.5rem 0; text-align: left; line-height: 1.6; }
+    .experience-time { white-space: normal; }
+    .profile-socials .social-buttons { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin: 0; }
+    .profile-socials .cv-button-wrap { width: 36px; height: 36px; margin: 0; }
+    .tab-content img { max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .fading-text { transition: none; }
+}
+
+/* Reserve dimensions before the icon custom element is upgraded. */
+lord-icon { display: inline-block; flex: none; vertical-align: middle; }

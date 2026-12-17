@@ -82,8 +82,6 @@ vars
 /*
 global
 */
-@import url(//fonts.googleapis.com/css?family=Open+Sans);
-
 /* Applying reset styles to specific elements */
 
 #custom-section  
@@ -359,3 +357,47 @@ border-radius: 50%;
 transform: translate(-50%, -50%) rotate(calc(var(--_current-rotation) * 1deg));
 transition: transform var(--tagcloud-transition-user-duration) var(--tagcloud-transition-user-ease);
 }
+
+#tech_stack .tech-stack-summary { overflow-wrap: anywhere; line-height: 1.6; }
+#custom-section .tagcloud-tag div a:focus-visible {
+    outline: 2px solid #007bff;
+    outline-offset: 3px;
+}
+#custom-section .tagcloud-wrapper:focus-within {
+    --tagcloud-animation-play-state: paused;
+}
+@media (max-width: 768px) {
+    #custom-section { --tagcloud-diameter: 22rem; --tagcloud-controls-diameter: 22rem; --tag-diameter: 3.5rem; --tag-font-size: 0.75rem; }
+}
+@media (max-width: 576px) {
+    #custom-section { --tagcloud-diameter: 18rem; --tagcloud-controls-diameter: 18rem; --tag-diameter: 3rem; --tag-font-size: 0.65rem; }
+}
+@media (max-width: 400px) {
+    #custom-section { --tagcloud-diameter: 15rem; --tagcloud-controls-diameter: 15rem; --tag-diameter: 2.5rem; --tag-font-size: 0.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #custom-section { --tagcloud-animation-play-state: paused; }
+}
+
+/* Preserve the rotating cloud on phones while containing each label within its orbit. */
+@media (max-width: 768px) {
+    #custom-section {
+        --tagcloud-diameter: min(24rem, calc(100vw - 3rem));
+        --tagcloud-controls-diameter: var(--tagcloud-diameter);
+        --tag-diameter: 3.5rem;
+        --tag-font-size: 0.7rem;
+    }
+    #custom-section .tagcloud-wrapper .tagcloud-tag div {
+        width: var(--tag-diameter);
+        max-width: 100%;
+        text-align: center;
+    }
+    #custom-section .tagcloud-wrapper .tagcloud-tag div a {
+        display: block;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+    }
+    #custom-section .tagcloud-tag img { max-width: 100%; }
+}
+
+#custom-section.is-offscreen { --tagcloud-animation-play-state: paused; }

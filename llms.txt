@@ -1,0 +1,35 @@
+# Azwad Fawad Hasan
+
+> AI, backend and full-stack engineer in Dhaka, Bangladesh, and research assistant at Independent University, Bangladesh. Work includes production web platforms, LLM agents, OCR/KYC systems, software-defined networks and network security.
+
+## Profile
+
+- [Portfolio](https://azwadfawadhasan.github.io/resume/): Biography, education, employment, projects, publications and technology experience.
+- [CV](https://azwadfawadhasan.github.io/resume/assets/cv/Azwad_Fawad_Hasan_CV.pdf): Professional experience and skills.
+- [LinkedIn](https://www.linkedin.com/in/azwad-fawad-hasan-369170217/)
+- [GitHub](https://github.com/AzwadFawadHasan)
+- [Google Scholar](https://scholar.google.com/citations?user=khgRDhYAAAAJ&hl=en)
+- [DBLP](https://dblp.org/pid/373/0735.html)
+
+## Experience
+
+Full-Stack Engineer at OITS Dhaka Ltd., September 2025–present. Built MMIS Afrika marketplace modules, REST APIs, payment workflows and AWS deployments; developed a fintech KYC microservice. Previously worked at Maple Service Solution Ltd. and Aamra Networks Ltd. Research Assistant at Independent University, Bangladesh, June 2022–present.
+
+## Publications
+
+- [Resilience of SDN Controllers to DDoS Attacks: A Comparative Study of RYU, ODL, and OVS](https://doi.org/10.1109/ICCWorkshops67674.2025.11162324): Azwad Fawad Hasan, Md Fahad Monir, Md Zoheb Hassan and Tarem Ahmed. IEEE ICC Workshops, 2025.
+- [Benchmarking Network Functionality: Performance Evaluation of SDN Controllers on Different Network Functions](https://doi.org/10.1109/VTC2024-Fall63153.2024.10756803): Md Fahad Monir, Azwad Fawad Hasan, Md Mozammal Hoque, Tarem Ahmed and Fabrizio Granelli. IEEE VTC Fall, 2024.
+- [Exploring SDN Based Firewall and NAPT: A Comparative Analysis with Iptables and OVS in Mininet](https://doi.org/10.1007/978-3-031-57916-5_37): Md Fahad Monir and Azwad Fawad Hasan. Springer AINA, 2024.
+- [Undergraduate Internship on InfiltraWatch](https://ar.iub.edu.bd/handle/11348/699): Academic repository report.
+
+## Open-source work
+
+- [OmniMRZ](https://github.com/AzwadFawadHasan/OmniMRZ): Python MRZ extraction and validation library.
+- [ScreenshotScanner](https://github.com/AzwadFawadHasan/ScreenshotScanner): Python screenshot detection library.
+- [Multi-controller SDN](https://github.com/AzwadFawadHasan/multi_controller_sdn): Network research project.
+
+## Contact
+
+Email: azwadfawadhasan@gmail.com
+
+This file is a navigation aid. The portfolio, CV and linked publications are the sources for the facts above.

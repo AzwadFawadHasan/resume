@@ -1,0 +1,18 @@
+{
+  "fastapi": "https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg",
+  "react": "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+  "nextjs": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg",
+  "typescript": "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+  "express": "https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg",
+  "nestjs": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg",
+  "postgresql": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+  "prisma": "https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg",
+  "kafka": "https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg",
+  "rabbitmq": "https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg",
+  "docker": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+  "aws-lightsail": "https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+  "nginx": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg",
+  "terraform": "https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg",
+  "openai": "https://raw.githubusercontent.com/simple-icons/simple-icons/14.0.0/icons/openai.svg",
+  "ollama": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/ollama.svg"
+}

@@ -1,0 +1,3 @@
+Brand vectors: sources.json. Devicon assets: MIT, see DEVICON-LICENSE.txt. OpenAI vector: Simple Icons 14.0.0, see SIMPLE-ICONS-LICENSE.md.
+Animated GIFs use gentle scaling and vertical motion; PNGs provide a still alternative for reduced motion.
+AWS Lightsail uses the AWS wordmark.

@@ -1,0 +1,5 @@
+Derived from the original images retained in assets/img/.
+Project screenshots: WebP, up to 960x720, quality 80.
+Profile portrait: WebP, 480x480, quality 85; original PNG fallback retained.
+Technology GIFs: at most 96x96; motion, timing and looping retained (identical resized frames may be combined).
+The new branded technology icons remain in tech_stack/new-icons with their source/license notes.

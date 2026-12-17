@@ -2608,6 +2608,60 @@
 							<iframe src="assets/widgets/visitor-globe.html" title="Visitor locations on a rotating globe"
 								width="200" height="225" loading="lazy" style="display: block; border: 0;"></iframe>
 						</div>
+						<div
+							id="mapmyvisitors-tracker"
+							style="position: absolute; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none;"
+							aria-hidden="true">
+							<script
+								type="text/javascript"
+								id="mapmyvisitors"
+								src="https://mapmyvisitors.com/map.js?d=CbJqZrOd3_6brk1dY8erOOn1i_oTxE_aFfwAa3xr_hM&cl=ffffff&w=a"></script>
+							<a href="https://mapmyvisitors.com/web/1c5r1" title="Visit tracker" tabindex="-1">
+								<img
+									src="https://mapmyvisitors.com/map.png?d=CbJqZrOd3_6brk1dY8erOOn1i_oTxE_aFfwAa3xr_hM&cl=ffffff"
+									alt="">
+							</a>
+						</div>
+						<script>
+							(function () {
+								var statsUrl = 'https://mapmyvisitors.com/web/1c5r1';
+								var globeWidget = document.getElementById('mapmyvisitors-widget');
+
+								function retargetGlobeLinks() {
+									if (!globeWidget) {
+										return;
+									}
+
+									globeWidget.querySelectorAll('a[href*="mapmyvisitors.com"]').forEach(function (link) {
+										link.href = statsUrl;
+										link.target = '_blank';
+										link.rel = 'noopener';
+									});
+								}
+
+								if (globeWidget) {
+									globeWidget.addEventListener('click', function (event) {
+										var link = event.target.closest('a[href*="mapmyvisitors.com"]');
+
+										if (link) {
+											event.preventDefault();
+											window.open(statsUrl, '_blank', 'noopener');
+										}
+									}, true);
+
+									new MutationObserver(retargetGlobeLinks).observe(globeWidget, {
+										childList: true,
+										subtree: true
+									});
+
+									window.addEventListener('load', function () {
+										retargetGlobeLinks();
+										window.setTimeout(retargetGlobeLinks, 1000);
+										window.setTimeout(retargetGlobeLinks, 3000);
+									});
+								}
+							})();
+						</script>
 					</div>
 
 

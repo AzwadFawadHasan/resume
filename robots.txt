@@ -1,6 +1,8 @@
+# Crawlers read this file only at the origin root /robots.txt.
+# For GitHub project Pages, copy it to the azwadfawadhasan.github.io repository.
 User-agent: *
+Allow: /resume/
 Disallow: /private/
 Disallow: /temp/
-Allow: /public/
-Allow: /resume/
+Disallow: /resume/tmp/
 Sitemap: https://azwadfawadhasan.github.io/resume/sitemap.xml

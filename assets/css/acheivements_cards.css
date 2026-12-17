@@ -87,91 +87,48 @@
     color: #6e4ce1;
 }
 
-/* Horizontal scroll */
-#achievements_section #horizontal-scroll {
-    padding: 32px 0;
-}
-
+/* Native horizontal scrolling is the fallback for touch, short screens and reduced motion. */
+#achievements_section #horizontal-scroll { padding: 24px 0; }
 #achievements_section .horizontal-scroll-wrapper {
-    overflow: hidden;
-    width: 100%; /* Ensure the wrapper takes the full width */
-    height: 525px;
-}
-
-#achievements_section .horizontal {
-    display: flex;
-    height: 100%;
-    width: 100%; /* Ensure the content inside the wrapper takes full width */
-}
-
-#achievements_section .horizontal>div {
-    display: flex;
-    flex-shrink: 0;
-    width: 100%; /* Ensure each card container takes full width */
-}
-
-#achievements_section .horizontal .card {
     width: 100%;
-    padding: 50px 40px;
-        /*background: #04091E;*/
-        background: #f8f9fa;
-    border-radius: 38px;
-    color: #000000;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
 }
-
-/* Responsive adjustments */
-@media screen and (max-width: 768px) {
-    #achievements_section .horizontal-scroll-wrapper {
-        height: 350px;
-    }
-
-    #achievements_section .horizontal .card {
-        padding: 30px 20px;
-    }
-
-    #achievements_section h1 {
-        font-size: 2.5rem;
-    }
-
-    #achievements_section h2 {
-        font-size: 1.5rem;
-    }
+#achievements_section .horizontal-scroll-wrapper.is-scroll-animated {
+    overflow: hidden;
+    height: 525px;
+    scroll-snap-type: none;
 }
-
-@media screen and (max-width: 480px) {
-    #achievements_section .horizontal-scroll-wrapper {
-        height: 280px;
-    }
-
-    #achievements_section .horizontal .card {
-        padding: 20px 15px;
-    }
-
-    #achievements_section h1 {
-        font-size: 2rem;
-    }
-
-    #achievements_section h2 {
-        font-size: 1.25rem;
-    }
+#achievements_section .horizontal { display: flex; width: 100%; }
+#achievements_section .horizontal .card {
+    flex: 0 0 100%;
+    min-width: 0;
+    padding: 32px;
+    background: #f8f9fa;
+    border-radius: 24px;
+    color: #000;
+    scroll-snap-align: start;
 }
-
-@media screen and (max-width: 320px) {
-    #achievements_section .horizontal-scroll-wrapper {
-        height: 220px;
-    }
-
-    #achievements_section .horizontal .card {
-        padding: 15px 10px;
-    }
-
-    #achievements_section h1 {
-        font-size: 1.75rem;
-    }
-
-    #achievements_section h2 {
-        font-size: 1rem;
-    }
+#achievements_section .is-scroll-animated .horizontal { height: 100%; }
+#achievements_section .horizontal .card img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 260px;
+    object-fit: contain;
+    min-height: 0;
+}
+#achievements_section .horizontal .card lord-icon {
+    flex: 0 1 200px;
+    max-height: 200px;
+    min-height: 0;
+}
+@media (max-width: 768px) {
+    #achievements #responsive-card { max-width: 100%; padding: 0; }
+    #achievements_section .horizontal .card { padding: 20px 16px; border-radius: 16px; }
+    #achievements_section h2 { font-size: 1.35rem; }
+    #achievements_section .horizontal .card p { font-size: 0.9rem; }
+    #achievements_section .horizontal .card h6 { font-size: 1rem; }
 }
 
 @media (max-width: 600px) {

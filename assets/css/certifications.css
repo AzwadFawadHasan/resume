@@ -13,7 +13,7 @@
 
 #certificates-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
     gap: 20px;
     padding: 10px;
 }
@@ -27,8 +27,8 @@
     transition: transform 0.3s ease;
 }
 
-.certificate-card:hover {
-    transform: scale(1.05);
+@media (hover: hover) and (min-width: 769px) {
+    .certificate-card:hover { transform: translateY(-3px); }
 }
 
 .certificate-image img {
@@ -54,6 +54,9 @@
 
 /* Mobile responsive adjustments */
 @media only screen and (max-width: 600px) {
+    #certificate-gallery { padding: 12px 0; }
+    #certificates-container { padding: 0; gap: 16px; }
+    .certificate-text { overflow-wrap: anywhere; }
     #gallery-title {
         font-size: 1.8rem;
     }
